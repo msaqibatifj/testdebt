@@ -12,3 +12,4 @@ data/tools/*.jar
 *.egg-info/
 pom.pit.xml
 data/tools/jnose/
+.agent-memory/
