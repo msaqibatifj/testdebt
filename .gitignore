@@ -13,3 +13,4 @@ data/tools/*.jar
 pom.pit.xml
 data/tools/jnose/
 .agent-memory/
+data/tools/jacoco/
